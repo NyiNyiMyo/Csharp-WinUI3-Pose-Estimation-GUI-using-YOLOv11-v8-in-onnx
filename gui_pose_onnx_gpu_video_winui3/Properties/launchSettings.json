@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "gui_pose_onnx_gpu_video_winui3 (Package)": {
+      "commandName": "Project"
+    },
+    "gui_pose_onnx_gpu_video_winui3 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
